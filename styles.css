@@ -1,0 +1,528 @@
+/* ========== THE CSS RESET ========== */
+
+/* 1. Set universal box-sizing */
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+
+/* 2. Remove default margin and padding */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+
+}
+
+
+
+/* 3. Ensure full height for html and body */
+html, body {
+  height: 100%;
+}
+
+/* 4. Font smoothing and base styles */
+body {
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  line-height: 1.5;
+  font-family: system-ui, sans-serif;
+  background-color: #fff;
+  color: #000;
+}
+
+/* 5. Remove default list styles */
+ul, ol {
+  list-style: none;
+}
+
+/* 6. Remove default link styles */
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+/* 7. Make media elements responsive */
+img, picture, video, canvas, svg {
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
+
+/* 8. Inherit font and remove default form styles */
+input, button, textarea, select {
+  font: inherit;
+  color: inherit;
+  background: none;
+  border: none;
+  outline: none;
+  appearance: none;
+}
+
+/* 9. Set pointer cursor on buttons */
+button {
+  cursor: pointer;
+}
+
+/* 10. Normalize table appearance */
+table {
+  border-collapse: collapse;
+  width: 100%;
+}
+
+/* 11. Remove default quotes on blockquotes and q */
+blockquote, q {
+  quotes: none;
+}
+blockquote::before, blockquote::after,
+q::before, q::after {
+  content: '';
+}
+
+/* 12. Responsive root font size */
+html {
+  font-size: 62.5%; /* 1rem = 10px */
+}
+body {
+  font-size: 1.6rem; /* = 16px */
+}
+
+/* 13. Enable smooth scrolling when focusing */
+html:focus-within {
+  scroll-behavior: smooth;
+}
+
+/* 14. Disable tap highlight on mobile */
+* {
+  -webkit-tap-highlight-color: transparent;
+}
+
+
+
+
+
+
+/* THE MENU SECTION */
+
+.topbar
+{
+
+        background: linear-gradient(
+    135deg,
+    #f9f1e7 0%,
+    #f3e5d3 50%,
+    #f9f1e7 100%
+    );
+
+}
+
+
+
+.topbar .links 
+{
+    text-align: center;
+    padding: 40px;
+    word-spacing: 70px;
+    font-size: 20px;
+    font-family: 'Playfair Display', serif;
+    font-style: italic;
+}
+
+
+.topbar .links a
+{
+      color: #8f8378; /* beige taupe élégant */
+    text-decoration: none;
+    font-weight: 500;
+    font-size: 20px;
+    padding: 8px 15px;
+    border-bottom: 2px solid transparent;
+    transition: color 0.4s ease, border-color 0.4s ease;
+    font-family: 'Cormorant Garamond', serif;
+    cursor: pointer;
+}
+
+
+
+.topbar .links a:hover,
+.topbar .links a:focus {
+  color: #b8a48b; /* beige clair, plus lumineux au hover */
+  border-bottom: 2px solid #b8a48b;
+  outline: none;
+}
+
+
+/* THE END OF THE MENU SECTION */
+
+/* THE ICONS SECTION*/
+
+.icons
+{
+    position: absolute;
+    top: 43px;
+    right: 50px;
+    display: flex;
+    gap: 23px;
+    font-size: 17px;
+}
+
+
+.icons a {
+  color: #8f8378; /* beige taupe élégant */
+  font-size: 19px; /* un peu plus grand que le texte */
+  transition: color 0.4s ease;
+  cursor: pointer;
+  text-decoration: none;
+}
+
+
+
+.icons a:hover,
+.icons a:focus {
+  color: #b8a48b; /* beige clair au hover */
+  outline: none;
+}
+
+/* THE END OF ICONS SECTION*/
+
+
+/* THE HEADER*/
+
+
+
+
+
+
+
+
+
+
+
+/* THE END OF THE HEADER*/
+
+
+/*THE MAIN SECTION*/
+
+
+main .container .background-img {
+    outline: 25px solid rgb(255, 255, 255);
+}
+
+
+main .container .background-img
+{
+    background-image: url(../WEBSITE-SHOP/img/LIVING-ROOM.jpg);
+    background-size: cover;
+    background-position: center;
+    height: 500px;    
+    opacity: 70%;
+
+}
+
+main .container .text {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start; /* positionne à gauche par défaut */
+    padding-top: 150px;
+    padding-left: 55%; /* décale légèrement vers la droite */
+}
+
+main .container .text h1 {
+    font-size: 50px;
+    color: #fff;
+    font-style: oblique;
+    font-family: 'Playfair Display', serif;
+    margin-bottom: 20px;
+}
+
+main .container .text .h3-paragraph {
+    font-size: 20px;
+    color: #fff;
+    font-style: oblique;
+    font-family: 'Playfair Display', serif;
+    margin-top: 10px;
+}
+
+
+
+.mini-text
+{
+    padding-top: 50px;
+    text-align: center;
+    font-family: 'Playfair Display', serif;
+    font-style: italic;
+    font-size: 23px;
+}
+
+
+.mini-text h2
+{
+    padding-top: 70px;
+    padding-bottom: 70px;
+}
+
+
+
+.button
+{
+    padding-top: 20px;
+}
+
+.button .luxury-button
+{
+  
+  font-size: 30px;
+  background-color: #b8860b;
+  padding: 16px;
+  border-radius: 10px;
+  color: #fff;
+}
+
+
+
+/* THE PICTURES SECTION*/
+
+.container-img
+{
+    display: flex;
+    justify-content: center;
+    gap: 60px;
+    padding: 60px ;
+}
+
+.container-img img
+{
+    width: 300px;
+    height: 300px;
+    object-fit: cover;
+    border-radius: 8px;
+    display: block;
+}
+
+
+.cite-1
+{
+    font-size: 22px;
+    font-style: oblique;
+    padding-top: 50px;
+    display: inline-block;
+    margin-left: 11px;
+    font-family: 'Playfair Display', serif;
+    font-weight: bold;
+}
+
+
+
+/* THE SECTION NUMBER 3*/
+
+
+.section-3
+{
+    background: linear-gradient(
+  to right,
+  #f9f7f3 0%,
+  #f4f1ea 25%,
+  #ede6dd 50%,
+  #e7dfd4 75%,
+  #e3d9cd 100%
+);
+
+
+}
+
+
+.section-3 h2
+{
+    padding-top: 90px;
+    text-align: center;
+    font-size: 30px;
+    font-style: oblique;
+    font-family: 'Playfair Display', serif;
+    margin: 40px;
+    margin-bottom: 50px;
+
+}
+
+
+.container-img-2
+{
+    display: flex;
+    justify-content: center;
+    gap: 70px;
+    padding: 50px;
+}
+
+.container-img-2 img
+{
+    width: 300px;
+    height: 300px;
+    object-fit: cover;
+    border-radius: 8px;
+    display: block;
+}
+
+
+
+figcaption
+{
+    padding-left: 104px;
+    padding-top: 30px;
+    font-size: 16px;
+    color: #000000; /* style général */
+}
+
+
+figcaption .span-1
+{
+    font-size: px;
+    font-weight: bold;
+    color: #b8860b; 
+
+  
+}
+
+
+.desc {
+    display: block;
+    margin-left: -18px; /* décalage vers la gauche */
+    padding-bottom: 40px;
+}
+
+
+
+.container-3 p
+{
+    font-size: 30px;
+    padding: 30px;
+    padding-top: 100px;
+    padding-left: 150px;
+    font-weight: bold;
+    font-family: 'Playfair Display', serif;
+    font-style: oblique;
+
+}
+
+
+
+
+
+.container-3 {
+  padding: 40px;
+}
+
+.content-wrapper {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 40px;
+}
+
+.text-button {
+  max-width: 500px;
+}
+
+.luxury-button {
+  margin-top: 20px;
+  margin-left: 160px;
+  padding: 20px 28px;
+  font-size: 16px;
+  background-color: #b8860b;
+  color: #fff;
+  border: none;
+  border-radius: 12px;
+  cursor: pointer;
+  font-family: 'Helvetica Neue', sans-serif;
+  transition: all 0.3s ease;
+}
+
+
+.luxury-button:hover {
+  background-color: transparent;
+  color: #8f8378; /* un beige taupe élégant */
+  border: 2px solid #8f8378;
+  box-shadow: inset 0 0 10px rgba(143, 131, 120, 0.3);
+  transition: color 0.4s ease, border-color 0.4s ease, box-shadow 0.4s ease;
+  cursor: pointer;
+}
+
+
+.img-button img {
+  width: 800px;
+  height: 400px;
+  object-fit: cover;
+  border-radius: 12px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+  opacity: 70%;
+}
+
+
+
+
+/* THE END OF THE SECTION NUMBER 3*/
+
+
+
+/*THE END OF THE MAIN SECTION*/
+
+
+
+/* THE FOOTER SECTION*/
+
+.luxury-footer {
+  background: linear-gradient(to right, #f9f7f3, #eae2d6);
+  padding: 70px 50px 40px;
+  border-top: 1px solid #e0dbd3;
+  color: #3a3a3a;
+  font-family: 'Cormorant Garamond', serif;
+}
+
+.footer-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.footer-brand h3 {
+  font-size: 26px; /* légèrement plus grand */
+  letter-spacing: 1px;
+  margin-bottom: 12px;
+  color: #655b5b;
+
+}
+
+.footer-brand p {
+  font-size: 18px; /* un peu plus lisible */
+  color: #655b5b;
+}
+
+/* Social icons */
+.footer-socials a {
+  margin-right: 20px;
+  display: inline-block;
+  transition: transform 0.3s ease;
+}
+
+.footer-socials a i {
+  font-size: 24px; /* légèrement agrandi */
+  color: #b8a48b;
+  transition: color 0.3s ease, transform 0.3s ease;
+}
+
+.footer-socials a:hover i {
+  color: #8f8378;
+  transform: scale(1.1);
+}
+
+/* Footer bottom text */
+.footer-bottom {
+  text-align: center;
+  margin-top: 50px;
+  font-size: 19px; /* plus visible */
+  color: #655b5b;
+  font-style: italic;
+}
+
+
+/* THE END OF THE FOOTER SECTION*/
